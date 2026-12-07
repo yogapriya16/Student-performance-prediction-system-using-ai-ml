@@ -1,0 +1,274 @@
+{
+  "dataset_type": "synthetic_demonstration",
+  "dataset_notice": "Models are trained on a documented synthetic institutional demonstration dataset (1,200 rows) to avoid misrepresenting real institutional records. Predictions are advisory indicators, not guaranteed outcomes.",
+  "dataset_rows": 1200,
+  "train_rows": 960,
+  "test_rows": 240,
+  "features": [
+    "prev_semester_gpa",
+    "current_internal_marks",
+    "attendance_pct",
+    "prev_semester_marks",
+    "assignment_performance",
+    "num_backlogs",
+    "subject_wise_avg",
+    "semester_number",
+    "prev_academic_history_cgpa"
+  ],
+  "categories": [
+    "Excellent Performance",
+    "Good Performance",
+    "Average Performance",
+    "Needs Improvement",
+    "At-Risk Student"
+  ],
+  "regression": {
+    "best_model": "Linear Regression",
+    "best_test_rmse": 0.3479,
+    "models": [
+      {
+        "model": "Linear Regression",
+        "cv_rmse": 0.3539,
+        "mae": 0.2675,
+        "rmse": 0.3479,
+        "r2_score": 0.9473
+      },
+      {
+        "model": "Random Forest Regressor",
+        "cv_rmse": 0.3974,
+        "mae": 0.3046,
+        "rmse": 0.391,
+        "r2_score": 0.9334
+      },
+      {
+        "model": "Decision Tree Regressor",
+        "cv_rmse": 0.4802,
+        "mae": 0.3654,
+        "rmse": 0.4579,
+        "r2_score": 0.9086
+      }
+    ],
+    "feature_importance": [
+      {
+        "feature": "prev_academic_history_cgpa",
+        "importance": 0.8317
+      },
+      {
+        "feature": "prev_semester_gpa",
+        "importance": 0.0593
+      },
+      {
+        "feature": "num_backlogs",
+        "importance": 0.0275
+      },
+      {
+        "feature": "subject_wise_avg",
+        "importance": 0.0273
+      },
+      {
+        "feature": "current_internal_marks",
+        "importance": 0.0227
+      },
+      {
+        "feature": "prev_semester_marks",
+        "importance": 0.0105
+      },
+      {
+        "feature": "assignment_performance",
+        "importance": 0.0091
+      },
+      {
+        "feature": "attendance_pct",
+        "importance": 0.0084
+      },
+      {
+        "feature": "semester_number",
+        "importance": 0.0034
+      }
+    ]
+  },
+  "classification": {
+    "best_model": "Logistic Regression",
+    "labels": [
+      "Excellent Performance",
+      "Good Performance",
+      "Average Performance",
+      "Needs Improvement",
+      "At-Risk Student"
+    ],
+    "best_confusion_matrix": [
+      [
+        17,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        39,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        57,
+        8,
+        0
+      ],
+      [
+        0,
+        1,
+        11,
+        39,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        41
+      ]
+    ],
+    "models": [
+      {
+        "model": "Random Forest Classifier",
+        "cv_f1_weighted": 0.7601,
+        "accuracy": 0.8167,
+        "precision": 0.818,
+        "recall": 0.8167,
+        "f1_score": 0.8166,
+        "confusion_matrix": [
+          [
+            17,
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            39,
+            6,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            59,
+            9,
+            0
+          ],
+          [
+            0,
+            1,
+            10,
+            40,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            41
+          ]
+        ]
+      },
+      {
+        "model": "Logistic Regression",
+        "cv_f1_weighted": 0.7724,
+        "accuracy": 0.8042,
+        "precision": 0.8067,
+        "recall": 0.8042,
+        "f1_score": 0.8042,
+        "confusion_matrix": [
+          [
+            17,
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            39,
+            6,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            57,
+            8,
+            0
+          ],
+          [
+            0,
+            1,
+            11,
+            39,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            41
+          ]
+        ]
+      },
+      {
+        "model": "Decision Tree Classifier",
+        "cv_f1_weighted": 0.7081,
+        "accuracy": 0.6917,
+        "precision": 0.6935,
+        "recall": 0.6917,
+        "f1_score": 0.6918,
+        "confusion_matrix": [
+          [
+            18,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            29,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            50,
+            11,
+            0
+          ],
+          [
+            0,
+            0,
+            12,
+            35,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            34
+          ]
+        ]
+      }
+    ]
+  }
+}

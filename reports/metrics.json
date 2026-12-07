@@ -1,0 +1,812 @@
+{
+  "dataset_rows": 1044,
+  "train_rows": 835,
+  "test_rows": 209,
+  "preprocessing": {
+    "raw_rows": 1044,
+    "cleaned_rows": 1044,
+    "duplicates_removed": 0,
+    "missing_values_before": 0,
+    "missing_values_after": 0
+  },
+  "modes": {
+    "full": {
+      "include_prior_grades": true,
+      "raw_feature_count": 33,
+      "encoded_feature_count": 60,
+      "selected_features_regression": [
+        {
+          "feature": "G2",
+          "f_score": 3528.45
+        },
+        {
+          "feature": "G1",
+          "f_score": 1496.48
+        },
+        {
+          "feature": "failures",
+          "f_score": 152.54
+        },
+        {
+          "feature": "higher_yes",
+          "f_score": 40.29
+        },
+        {
+          "feature": "higher_no",
+          "f_score": 40.29
+        },
+        {
+          "feature": "Medu",
+          "f_score": 39.32
+        },
+        {
+          "feature": "subject_portuguese",
+          "f_score": 26.84
+        },
+        {
+          "feature": "subject_math",
+          "f_score": 26.84
+        },
+        {
+          "feature": "Fedu",
+          "f_score": 22.12
+        },
+        {
+          "feature": "studytime",
+          "f_score": 21.92
+        },
+        {
+          "feature": "Dalc",
+          "f_score": 15.92
+        },
+        {
+          "feature": "school_MS",
+          "f_score": 15.81
+        }
+      ],
+      "selected_features_classification": [
+        {
+          "feature": "G2",
+          "f_score": 638.18
+        },
+        {
+          "feature": "G1",
+          "f_score": 491.1
+        },
+        {
+          "feature": "failures",
+          "f_score": 153.78
+        },
+        {
+          "feature": "higher_yes",
+          "f_score": 35.22
+        },
+        {
+          "feature": "higher_no",
+          "f_score": 35.22
+        },
+        {
+          "feature": "subject_math",
+          "f_score": 31.46
+        },
+        {
+          "feature": "subject_portuguese",
+          "f_score": 31.46
+        },
+        {
+          "feature": "school_GP",
+          "f_score": 22.65
+        },
+        {
+          "feature": "school_MS",
+          "f_score": 22.65
+        },
+        {
+          "feature": "age",
+          "f_score": 16.02
+        },
+        {
+          "feature": "absences",
+          "f_score": 12.18
+        },
+        {
+          "feature": "guardian_other",
+          "f_score": 9.21
+        }
+      ],
+      "regression": {
+        "best_model": "Random Forest Regressor",
+        "models": [
+          {
+            "model": "Random Forest Regressor",
+            "cv_rmse": 1.4832,
+            "test_mae": 0.8383,
+            "test_mse": 1.3732,
+            "test_rmse": 1.1718,
+            "test_r2": 0.9152
+          },
+          {
+            "model": "Linear Regression",
+            "cv_rmse": 1.6739,
+            "test_mae": 0.8776,
+            "test_mse": 1.5454,
+            "test_rmse": 1.2431,
+            "test_r2": 0.9045
+          },
+          {
+            "model": "Decision Tree Regressor",
+            "cv_rmse": 1.736,
+            "test_mae": 0.8145,
+            "test_mse": 1.6058,
+            "test_rmse": 1.2672,
+            "test_r2": 0.9008
+          }
+        ],
+        "feature_importances": [
+          {
+            "feature": "G2",
+            "importance": 0.8156
+          },
+          {
+            "feature": "absences",
+            "importance": 0.0657
+          },
+          {
+            "feature": "age",
+            "importance": 0.0114
+          },
+          {
+            "feature": "famrel",
+            "importance": 0.0086
+          },
+          {
+            "feature": "studytime",
+            "importance": 0.0082
+          },
+          {
+            "feature": "health",
+            "importance": 0.0067
+          },
+          {
+            "feature": "G1",
+            "importance": 0.0066
+          },
+          {
+            "feature": "goout",
+            "importance": 0.0056
+          },
+          {
+            "feature": "subject_portuguese",
+            "importance": 0.0055
+          },
+          {
+            "feature": "subject_math",
+            "importance": 0.0052
+          },
+          {
+            "feature": "Medu",
+            "importance": 0.0037
+          },
+          {
+            "feature": "Fedu",
+            "importance": 0.0036
+          }
+        ]
+      },
+      "classification_binary": {
+        "best_model": "Logistic Regression",
+        "models": [
+          {
+            "model": "Logistic Regression",
+            "cv_f1_weighted": 0.9212,
+            "test_accuracy": 0.9187,
+            "test_precision": 0.9193,
+            "test_recall": 0.9187,
+            "test_f1_weighted": 0.919,
+            "test_roc_auc": 0.9665
+          },
+          {
+            "model": "Random Forest Classifier",
+            "cv_f1_weighted": 0.9148,
+            "test_accuracy": 0.9187,
+            "test_precision": 0.9172,
+            "test_recall": 0.9187,
+            "test_f1_weighted": 0.9177,
+            "test_roc_auc": 0.9719
+          },
+          {
+            "model": "Decision Tree Classifier",
+            "cv_f1_weighted": 0.8988,
+            "test_accuracy": 0.8995,
+            "test_precision": 0.8976,
+            "test_recall": 0.8995,
+            "test_f1_weighted": 0.8983,
+            "test_roc_auc": 0.942
+          }
+        ],
+        "confusion_matrix": [
+          [
+            38,
+            8
+          ],
+          [
+            9,
+            154
+          ]
+        ],
+        "feature_importances": [
+          {
+            "feature": "G2",
+            "importance": 0.252
+          },
+          {
+            "feature": "G1",
+            "importance": 0.0777
+          },
+          {
+            "feature": "Fjob_at_home",
+            "importance": 0.0326
+          },
+          {
+            "feature": "school_MS",
+            "importance": 0.0304
+          },
+          {
+            "feature": "school_GP",
+            "importance": 0.03
+          },
+          {
+            "feature": "Fjob_health",
+            "importance": 0.029
+          },
+          {
+            "feature": "reason_course",
+            "importance": 0.0277
+          },
+          {
+            "feature": "Mjob_health",
+            "importance": 0.0261
+          },
+          {
+            "feature": "subject_math",
+            "importance": 0.0247
+          },
+          {
+            "feature": "subject_portuguese",
+            "importance": 0.0244
+          },
+          {
+            "feature": "traveltime",
+            "importance": 0.0222
+          },
+          {
+            "feature": "Walc",
+            "importance": 0.0192
+          }
+        ]
+      },
+      "classification_tier": {
+        "best_model": "Random Forest Classifier",
+        "labels": [
+          "F",
+          "D",
+          "C",
+          "B",
+          "A"
+        ],
+        "models": [
+          {
+            "model": "Random Forest Classifier",
+            "cv_f1_weighted": 0.7378,
+            "test_accuracy": 0.7081,
+            "test_precision": 0.7109,
+            "test_recall": 0.7081,
+            "test_f1_weighted": 0.7071
+          },
+          {
+            "model": "Decision Tree Classifier",
+            "cv_f1_weighted": 0.7088,
+            "test_accuracy": 0.7368,
+            "test_precision": 0.7368,
+            "test_recall": 0.7368,
+            "test_f1_weighted": 0.7351
+          },
+          {
+            "model": "Logistic Regression",
+            "cv_f1_weighted": 0.6915,
+            "test_accuracy": 0.6555,
+            "test_precision": 0.663,
+            "test_recall": 0.6555,
+            "test_f1_weighted": 0.6547
+          }
+        ],
+        "confusion_matrix": [
+          [
+            36,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            49,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            26,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            7,
+            22,
+            6
+          ],
+          [
+            0,
+            0,
+            0,
+            9,
+            15
+          ]
+        ],
+        "feature_importances": [
+          {
+            "feature": "G2",
+            "importance": 0.2843
+          },
+          {
+            "feature": "G1",
+            "importance": 0.1665
+          },
+          {
+            "feature": "absences",
+            "importance": 0.0314
+          },
+          {
+            "feature": "failures",
+            "importance": 0.028
+          },
+          {
+            "feature": "age",
+            "importance": 0.0226
+          },
+          {
+            "feature": "health",
+            "importance": 0.0223
+          },
+          {
+            "feature": "Medu",
+            "importance": 0.0219
+          },
+          {
+            "feature": "Walc",
+            "importance": 0.0214
+          },
+          {
+            "feature": "goout",
+            "importance": 0.021
+          },
+          {
+            "feature": "freetime",
+            "importance": 0.0192
+          },
+          {
+            "feature": "Fedu",
+            "importance": 0.0189
+          },
+          {
+            "feature": "famrel",
+            "importance": 0.0166
+          }
+        ]
+      }
+    },
+    "early_warning": {
+      "include_prior_grades": false,
+      "raw_feature_count": 31,
+      "encoded_feature_count": 58,
+      "selected_features_regression": [
+        {
+          "feature": "failures",
+          "f_score": 152.54
+        },
+        {
+          "feature": "higher_yes",
+          "f_score": 40.29
+        },
+        {
+          "feature": "higher_no",
+          "f_score": 40.29
+        },
+        {
+          "feature": "Medu",
+          "f_score": 39.32
+        },
+        {
+          "feature": "subject_portuguese",
+          "f_score": 26.84
+        },
+        {
+          "feature": "subject_math",
+          "f_score": 26.84
+        },
+        {
+          "feature": "Fedu",
+          "f_score": 22.12
+        },
+        {
+          "feature": "studytime",
+          "f_score": 21.92
+        },
+        {
+          "feature": "Dalc",
+          "f_score": 15.92
+        },
+        {
+          "feature": "school_MS",
+          "f_score": 15.81
+        },
+        {
+          "feature": "school_GP",
+          "f_score": 15.81
+        },
+        {
+          "feature": "reason_reputation",
+          "f_score": 14.74
+        }
+      ],
+      "selected_features_classification": [
+        {
+          "feature": "failures",
+          "f_score": 153.78
+        },
+        {
+          "feature": "higher_yes",
+          "f_score": 35.22
+        },
+        {
+          "feature": "higher_no",
+          "f_score": 35.22
+        },
+        {
+          "feature": "subject_math",
+          "f_score": 31.46
+        },
+        {
+          "feature": "subject_portuguese",
+          "f_score": 31.46
+        },
+        {
+          "feature": "school_GP",
+          "f_score": 22.65
+        },
+        {
+          "feature": "school_MS",
+          "f_score": 22.65
+        },
+        {
+          "feature": "age",
+          "f_score": 16.02
+        },
+        {
+          "feature": "absences",
+          "f_score": 12.18
+        },
+        {
+          "feature": "guardian_other",
+          "f_score": 9.21
+        },
+        {
+          "feature": "reason_course",
+          "f_score": 8.78
+        },
+        {
+          "feature": "goout",
+          "f_score": 8.6
+        }
+      ],
+      "regression": {
+        "best_model": "Random Forest Regressor",
+        "models": [
+          {
+            "model": "Random Forest Regressor",
+            "cv_rmse": 3.1704,
+            "test_mae": 2.4224,
+            "test_mse": 11.168,
+            "test_rmse": 3.3419,
+            "test_r2": 0.31
+          },
+          {
+            "model": "Linear Regression",
+            "cv_rmse": 3.3883,
+            "test_mae": 2.6184,
+            "test_mse": 12.4341,
+            "test_rmse": 3.5262,
+            "test_r2": 0.2318
+          },
+          {
+            "model": "Decision Tree Regressor",
+            "cv_rmse": 3.611,
+            "test_mae": 2.915,
+            "test_mse": 16.0003,
+            "test_rmse": 4.0,
+            "test_r2": 0.0115
+          }
+        ],
+        "feature_importances": [
+          {
+            "feature": "failures",
+            "importance": 0.2079
+          },
+          {
+            "feature": "absences",
+            "importance": 0.1242
+          },
+          {
+            "feature": "health",
+            "importance": 0.0392
+          },
+          {
+            "feature": "freetime",
+            "importance": 0.0386
+          },
+          {
+            "feature": "studytime",
+            "importance": 0.0367
+          },
+          {
+            "feature": "Medu",
+            "importance": 0.0336
+          },
+          {
+            "feature": "goout",
+            "importance": 0.0325
+          },
+          {
+            "feature": "Walc",
+            "importance": 0.0309
+          },
+          {
+            "feature": "age",
+            "importance": 0.0308
+          },
+          {
+            "feature": "Fedu",
+            "importance": 0.0266
+          },
+          {
+            "feature": "famrel",
+            "importance": 0.0226
+          },
+          {
+            "feature": "Dalc",
+            "importance": 0.0225
+          }
+        ]
+      },
+      "classification_binary": {
+        "best_model": "Logistic Regression",
+        "models": [
+          {
+            "model": "Logistic Regression",
+            "cv_f1_weighted": 0.7614,
+            "test_accuracy": 0.8134,
+            "test_precision": 0.7952,
+            "test_recall": 0.8134,
+            "test_f1_weighted": 0.7969,
+            "test_roc_auc": 0.7354
+          },
+          {
+            "model": "Random Forest Classifier",
+            "cv_f1_weighted": 0.7484,
+            "test_accuracy": 0.8038,
+            "test_precision": 0.7793,
+            "test_recall": 0.8038,
+            "test_f1_weighted": 0.7742,
+            "test_roc_auc": 0.8078
+          },
+          {
+            "model": "Decision Tree Classifier",
+            "cv_f1_weighted": 0.7382,
+            "test_accuracy": 0.6986,
+            "test_precision": 0.7055,
+            "test_recall": 0.6986,
+            "test_f1_weighted": 0.7019,
+            "test_roc_auc": 0.647
+          }
+        ],
+        "confusion_matrix": [
+          [
+            18,
+            28
+          ],
+          [
+            11,
+            152
+          ]
+        ],
+        "feature_importances": [
+          {
+            "feature": "subject_portuguese",
+            "importance": 0.0669
+          },
+          {
+            "feature": "school_GP",
+            "importance": 0.0614
+          },
+          {
+            "feature": "failures",
+            "importance": 0.061
+          },
+          {
+            "feature": "subject_math",
+            "importance": 0.0578
+          },
+          {
+            "feature": "school_MS",
+            "importance": 0.0523
+          },
+          {
+            "feature": "higher_yes",
+            "importance": 0.0444
+          },
+          {
+            "feature": "higher_no",
+            "importance": 0.0353
+          },
+          {
+            "feature": "schoolsup_no",
+            "importance": 0.0323
+          },
+          {
+            "feature": "Fjob_at_home",
+            "importance": 0.0271
+          },
+          {
+            "feature": "nursery_no",
+            "importance": 0.0266
+          },
+          {
+            "feature": "reason_course",
+            "importance": 0.0258
+          },
+          {
+            "feature": "Fjob_health",
+            "importance": 0.0245
+          }
+        ]
+      },
+      "classification_tier": {
+        "best_model": "Random Forest Classifier",
+        "labels": [
+          "F",
+          "D",
+          "C",
+          "B",
+          "A"
+        ],
+        "models": [
+          {
+            "model": "Random Forest Classifier",
+            "cv_f1_weighted": 0.3855,
+            "test_accuracy": 0.3493,
+            "test_precision": 0.3488,
+            "test_recall": 0.3493,
+            "test_f1_weighted": 0.3375
+          },
+          {
+            "model": "Logistic Regression",
+            "cv_f1_weighted": 0.3542,
+            "test_accuracy": 0.3397,
+            "test_precision": 0.3319,
+            "test_recall": 0.3397,
+            "test_f1_weighted": 0.3333
+          },
+          {
+            "model": "Decision Tree Classifier",
+            "cv_f1_weighted": 0.317,
+            "test_accuracy": 0.2679,
+            "test_precision": 0.2901,
+            "test_recall": 0.2679,
+            "test_f1_weighted": 0.2742
+          }
+        ],
+        "confusion_matrix": [
+          [
+            22,
+            22,
+            0,
+            2,
+            0
+          ],
+          [
+            14,
+            30,
+            8,
+            8,
+            1
+          ],
+          [
+            4,
+            22,
+            9,
+            5,
+            3
+          ],
+          [
+            4,
+            11,
+            6,
+            8,
+            6
+          ],
+          [
+            3,
+            10,
+            3,
+            4,
+            4
+          ]
+        ],
+        "feature_importances": [
+          {
+            "feature": "absences",
+            "importance": 0.0527
+          },
+          {
+            "feature": "failures",
+            "importance": 0.0523
+          },
+          {
+            "feature": "health",
+            "importance": 0.0419
+          },
+          {
+            "feature": "Walc",
+            "importance": 0.0392
+          },
+          {
+            "feature": "Medu",
+            "importance": 0.0388
+          },
+          {
+            "feature": "goout",
+            "importance": 0.0364
+          },
+          {
+            "feature": "age",
+            "importance": 0.0361
+          },
+          {
+            "feature": "freetime",
+            "importance": 0.0347
+          },
+          {
+            "feature": "Fedu",
+            "importance": 0.0319
+          },
+          {
+            "feature": "studytime",
+            "importance": 0.0312
+          },
+          {
+            "feature": "famrel",
+            "importance": 0.0295
+          },
+          {
+            "feature": "traveltime",
+            "importance": 0.0257
+          }
+        ]
+      }
+    }
+  }
+}

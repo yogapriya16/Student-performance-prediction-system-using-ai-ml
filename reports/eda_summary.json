@@ -1,0 +1,72 @@
+{
+  "total_records": 1044,
+  "math_records": 395,
+  "portuguese_records": 649,
+  "feature_count": 37,
+  "missing_values": 0,
+  "preprocessing": {
+    "raw_rows": 1044,
+    "cleaned_rows": 1044,
+    "duplicates_removed": 0,
+    "missing_values_before": 0,
+    "missing_values_after": 0
+  },
+  "mean_g3": 11.34,
+  "median_g3": 11.0,
+  "std_g3": 3.86,
+  "mean_absences": 4.43,
+  "pass_rate_pct": 77.97,
+  "subject_mean_g3": {
+    "math": 10.42,
+    "portuguese": 11.91
+  },
+  "grade_tier_counts": {
+    "F": 230,
+    "D": 304,
+    "C": 216,
+    "B": 172,
+    "A": 122
+  },
+  "top_correlations_with_g3": [
+    {
+      "feature": "G2",
+      "correlation": 0.911
+    },
+    {
+      "feature": "G1",
+      "correlation": 0.809
+    },
+    {
+      "feature": "failures",
+      "correlation": -0.383
+    },
+    {
+      "feature": "Medu",
+      "correlation": 0.201
+    },
+    {
+      "feature": "studytime",
+      "correlation": 0.162
+    },
+    {
+      "feature": "Fedu",
+      "correlation": 0.16
+    },
+    {
+      "feature": "Dalc",
+      "correlation": -0.13
+    },
+    {
+      "feature": "age",
+      "correlation": -0.125
+    },
+    {
+      "feature": "Walc",
+      "correlation": -0.116
+    },
+    {
+      "feature": "traveltime",
+      "correlation": -0.103
+    }
+  ]
+}
