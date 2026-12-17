@@ -16,7 +16,10 @@ REPORTS_DIR = BASE_DIR / "reports"
 
 # Main normalized SQLAlchemy SQLite database (separate from legacy academic_records.db so existing Streamlit tests stay intact)
 APP_DB_PATH = DATA_PROCESSED_DIR / "smart_academic_system.db"
-DATABASE_URL = os.environ.get("DATABASE_URL", f"sqlite:///{APP_DB_PATH.as_posix()}")
+_raw_db_url = os.environ.get("DATABASE_URL", f"sqlite:///{APP_DB_PATH.as_posix()}")
+if _raw_db_url.startswith("postgres://"):
+    _raw_db_url = _raw_db_url.replace("postgres://", "postgresql://", 1)
+DATABASE_URL = _raw_db_url
 
 JWT_SECRET_KEY = os.environ.get("JWT_SECRET_KEY", "smart-academic-ai-dev-secret-key-2026-change-in-prod")
 JWT_ALGORITHM = "HS256"
